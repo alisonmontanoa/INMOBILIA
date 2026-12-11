@@ -1,0 +1,365 @@
+.inm-navbar {
+    position: relative;
+    z-index: 100;
+    width: 100%;
+    background: #f8f6f1;
+    border-bottom: 1px solid #eae3d8;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+.inm-navbar *,
+.inm-navbar *::before,
+.inm-navbar *::after {
+    box-sizing: border-box;
+}
+
+.inm-navbar-contenido {
+    width: 100%;
+    max-width: 1440px;
+    min-height: 88px;
+    margin: 0 auto;
+    padding: 0 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+/* MARCA */
+
+.inm-navbar-marca {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    flex-shrink: 0;
+
+    color: #25221f;
+    text-decoration: none;
+}
+
+.inm-navbar-icono {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    background: #25221f;
+    color: #e9ddca;
+    border-radius: 50%;
+}
+
+.inm-navbar-identidad strong {
+    display: block;
+    color: #25221f;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    line-height: 1.3;
+}
+
+.inm-navbar-identidad small {
+    display: block;
+    margin-top: 2px;
+
+    color: #a18a67;
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 3px;
+}
+
+/* ENLACES */
+
+.inm-navbar-enlaces {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.inm-enlace {
+    position: relative;
+    padding: 8px 0;
+
+    color: #625b51;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition: color 0.25s ease;
+}
+
+.inm-enlace:hover,
+.inm-enlace.activo {
+    color: #a58b65;
+}
+
+.inm-enlace.activo {
+    font-weight: 700;
+}
+
+.inm-enlace.activo::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+
+    width: 100%;
+    height: 2px;
+
+    background: #a58b65;
+}
+
+/* USUARIO */
+
+.inm-navbar-usuario {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.inm-navbar-perfil {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    color: #514b43;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.inm-navbar-perfil svg {
+    flex-shrink: 0;
+    color: #a58b65;
+}
+
+.inm-navbar-perfil span {
+    display: block;
+    max-width: 145px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* BOTÓN MI CUENTA */
+
+.inm-navbar-cuenta {
+    min-height: 42px;
+    padding: 0 17px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    background: #493526;
+    color: #ffffff;
+
+    border: 1px solid #493526;
+    border-radius: 5px;
+
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition: all 0.25s ease;
+}
+
+.inm-navbar-cuenta svg {
+    color: #ffffff;
+    stroke: #ffffff;
+}
+
+.inm-navbar-cuenta:hover {
+    background: #302319;
+    border-color: #302319;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(48, 35, 25, 0.18);
+}
+
+/* BOTÓN CERRAR SESIÓN */
+
+.inm-navbar-salir {
+    width: 39px;
+    height: 39px;
+
+    display: grid;
+    place-items: center;
+
+    background: transparent;
+    border: 1px solid #e5dfd4;
+    border-radius: 5px;
+
+    color: #493526;
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+.inm-navbar-salir:hover:not(:disabled) {
+    background: #493526;
+    border-color: #493526;
+    color: #ffffff;
+}
+
+.inm-navbar-salir:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* ERROR DE SESIÓN */
+
+.inm-navbar-error {
+    margin: 0;
+    padding: 8px 20px;
+
+    background: #fff0ed;
+    color: #a33b2d;
+
+    font-size: 12px;
+    text-align: center;
+}
+
+/* =========================================
+   RESPONSIVE - TABLETS
+========================================= */
+
+@media (max-width: 1100px) {
+    .inm-navbar-contenido {
+        padding: 0 30px;
+        gap: 20px;
+    }
+
+    .inm-navbar-enlaces {
+        gap: 19px;
+    }
+
+    .inm-enlace {
+        font-size: 12px;
+    }
+
+    .inm-navbar-perfil span {
+        max-width: 105px;
+    }
+}
+
+/* =========================================
+   RESPONSIVE - MÓVILES
+========================================= */
+
+@media (max-width: 760px) {
+    .inm-navbar-contenido {
+        min-height: auto;
+        padding: 15px 22px;
+
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 16px;
+    }
+
+    .inm-navbar-icono {
+        width: 41px;
+        height: 41px;
+    }
+
+    .inm-navbar-identidad strong {
+        font-size: 17px;
+    }
+
+    .inm-navbar-enlaces {
+        grid-column: 1 / -1;
+        grid-row: 2;
+
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 25px;
+
+        padding-top: 13px;
+        border-top: 1px solid #eae3d8;
+    }
+
+    .inm-enlace {
+        font-size: 12px;
+    }
+
+    .inm-navbar-usuario {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .inm-navbar-perfil span {
+        max-width: 105px;
+    }
+}
+
+/* =========================================
+   RESPONSIVE - CELULARES PEQUEÑOS
+========================================= */
+
+@media (max-width: 420px) {
+    .inm-navbar-contenido {
+        padding: 13px 14px;
+        gap: 13px;
+    }
+
+    .inm-navbar-icono {
+        width: 37px;
+        height: 37px;
+    }
+
+    .inm-navbar-icono svg {
+        width: 21px;
+    }
+
+    .inm-navbar-identidad strong {
+        font-size: 15px;
+        letter-spacing: 1.5px;
+    }
+
+    .inm-navbar-identidad small {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+    .inm-navbar-cuenta {
+        min-height: 38px;
+        padding: 0 10px;
+        gap: 5px;
+        font-size: 10px;
+    }
+
+    .inm-navbar-cuenta svg {
+        width: 14px;
+    }
+
+    .inm-navbar-perfil {
+        gap: 5px;
+        font-size: 10px;
+    }
+
+    .inm-navbar-perfil span {
+        max-width: 75px;
+    }
+
+    .inm-navbar-salir {
+        width: 34px;
+        height: 34px;
+    }
+
+    .inm-navbar-enlaces {
+        gap: 10px 17px;
+    }
+
+    .inm-enlace {
+        font-size: 11px;
+    }
+}

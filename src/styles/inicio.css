@@ -1,0 +1,863 @@
+.inicio-premium {
+    width: 100%;
+    overflow: hidden;
+    background: #f8f6f1;
+    color: #514b43;
+}
+
+/* NAVEGACIÓN */
+
+.inicio-header {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    background: #f8f6f1;
+    border-bottom: 1px solid #eae3d8;
+}
+
+.inicio-header-contenido {
+    max-width: 1320px;
+    min-height: 88px;
+    margin: auto;
+    padding: 0 55px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.marca-inmobiliaria {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    color: #25221f;
+    text-decoration: none;
+}
+
+.marca-icono {
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    background: #25221f;
+    color: #e9ddca;
+    border-radius: 50%;
+}
+
+.marca-inmobiliaria strong {
+    display: block;
+    font-size: 19px;
+    letter-spacing: 2px;
+    line-height: 1.3;
+}
+
+.marca-inmobiliaria small {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #a18a67;
+}
+
+.inicio-nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.inicio-nav a {
+    position: relative;
+    color: #625b51;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.25s;
+}
+
+.inicio-nav a:hover,
+.inicio-nav a.nav-activo {
+    color: #a58b65;
+}
+
+.inicio-header-contenido .boton-acceso {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 20px;
+
+    background-color: #493526;
+    color: #ffffff;
+
+    border: 1px solid #493526;
+    border-radius: 5px;
+
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: all 0.25s ease;
+}
+
+.inicio-header-contenido .boton-acceso svg {
+    color: #ffffff;
+    stroke: #ffffff;
+}
+
+.inicio-header-contenido .boton-acceso:hover {
+    background-color: #302319;
+    color: #ffffff;
+    border-color: #302319;
+
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(48, 35, 25, 0.22);
+}
+
+.inicio-header-contenido .boton-acceso:hover svg {
+    color: #ffffff;
+    stroke: #ffffff;
+}
+
+/* HERO */
+
+.hero-inmobiliario {
+    position: relative;
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    background: #39352f;
+    overflow: hidden;
+}
+
+.hero-imagen {
+    position: absolute;
+    inset: 0;
+    background-image: url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85');
+    background-position: center;
+    background-size: cover;
+    transform: scale(1.01);
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(27, 25, 22, 0.88) 0%,
+        rgba(27, 25, 22, 0.70) 45%,
+        rgba(27, 25, 22, 0.13) 100%
+    );
+}
+
+.hero-contenido {
+    position: relative;
+    z-index: 2;
+    max-width: 1320px;
+    width: 100%;
+    margin: auto;
+    padding: 100px 70px 125px;
+    color: white;
+}
+
+.etiqueta-premium {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 28px;
+    color: #e8d7b9;
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.hero-contenido h1 {
+    margin: 0 0 25px;
+    color: white;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(45px, 5.5vw, 76px);
+    font-weight: 400;
+    line-height: 1.13;
+    letter-spacing: -1px;
+}
+
+.hero-contenido h1 span {
+    color: #d7bd91;
+    font-style: italic;
+}
+
+.hero-contenido > p {
+    max-width: 470px;
+    margin-bottom: 35px;
+    color: #eee9e1;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.boton-hero {
+    display: inline-flex;
+    align-items: center;
+    gap: 22px;
+    padding: 16px 25px;
+    background: #e9ddca;
+    color: #25221f;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: all 0.3s;
+}
+
+.boton-hero:hover {
+    background: #b49a70;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.hero-indicador {
+    position: absolute;
+    z-index: 2;
+    bottom: 35px;
+    right: 65px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #f0e7d8;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.hero-indicador span {
+    width: 35px;
+    height: 1px;
+    background: #d7bd91;
+}
+
+/* BUSCADOR */
+
+.buscador-inicio {
+    position: relative;
+    z-index: 3;
+    max-width: 1190px;
+    margin: -1px auto 0;
+    padding: 43px 45px;
+    background: #fff;
+    box-shadow: 0 15px 45px rgba(37, 34, 31, 0.07);
+}
+
+.buscador-titulo {
+    margin-bottom: 27px;
+}
+
+.buscador-titulo > span,
+.subtitulo-premium {
+    color: #a58b65;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.buscador-titulo h2 {
+    margin: 8px 0 0;
+    font-size: 28px;
+}
+
+.buscador-opciones {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr 1fr auto;
+    align-items: center;
+    gap: 22px;
+}
+
+.buscador-item {
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding-right: 18px;
+    border-right: 1px solid #e9e3da;
+    color: #aa9068;
+}
+
+.buscador-item div {
+    min-width: 0;
+}
+
+.buscador-item small {
+    display: block;
+    margin-bottom: 4px;
+    color: #91877b;
+    font-size: 10px;
+}
+
+.buscador-item strong {
+    display: block;
+    color: #35302a;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.boton-buscar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 48px;
+    padding: 0 23px;
+    background: #25221f;
+    color: white;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.boton-buscar:hover {
+    background: #b49a70;
+    color: white;
+}
+
+/* SECCIONES GENERALES */
+
+.seccion-destacadas,
+.seccion-servicios {
+    max-width: 1190px;
+    margin: auto;
+    padding: 105px 25px;
+}
+
+.seccion-encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 25px;
+    margin-bottom: 38px;
+}
+
+.seccion-encabezado h2,
+.nosotros-contenido h2,
+.servicios-titulo h2 {
+    margin: 12px 0;
+    font-size: clamp(29px, 3.5vw, 43px);
+}
+
+.seccion-encabezado p,
+.servicios-titulo p {
+    max-width: 540px;
+    color: #82796d;
+    font-size: 13px;
+}
+
+.enlace-ver-todo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #8e7654;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* CATEGORÍAS */
+
+.categorias-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.categoria-card {
+    position: relative;
+    min-height: 400px;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+    background: #d7cbb9;
+    text-decoration: none;
+}
+
+.categoria-imagen {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.7s;
+}
+
+.categoria-card:hover .categoria-imagen {
+    transform: scale(1.08);
+}
+
+.categoria-casa .categoria-imagen {
+    background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85');
+}
+
+.categoria-departamento .categoria-imagen {
+    background-image: url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85');
+}
+
+.categoria-terreno .categoria-imagen {
+    background-image: url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=85');
+}
+
+.categoria-card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(22, 20, 17, 0.87),
+        rgba(22, 20, 17, 0.02) 85%
+    );
+}
+
+.categoria-contenido {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    padding: 28px;
+    color: white;
+}
+
+.categoria-contenido > span {
+    color: #e2cba5;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.categoria-contenido h3 {
+    margin: 10px 0 5px;
+    color: white;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 30px;
+}
+
+.categoria-contenido p {
+    margin: 0;
+    color: #eee9e1;
+    font-size: 11px;
+}
+
+.categoria-contenido svg {
+    position: absolute;
+    right: 25px;
+    bottom: 30px;
+    color: #e2cba5;
+}
+
+/* NOSOTROS */
+
+.seccion-nosotros {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 85px;
+    padding: 95px max(calc((100% - 1140px) / 2), 45px);
+    background: #eee8dd;
+}
+
+.nosotros-imagen {
+    position: relative;
+    min-height: 470px;
+}
+
+.nosotros-foto {
+    position: absolute;
+    inset: 0 45px 35px 0;
+    background-image: url('https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=85');
+    background-size: cover;
+    background-position: center;
+}
+
+.nosotros-sello {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 180px;
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: #25221f;
+    color: #e9ddca;
+    text-align: center;
+}
+
+.nosotros-sello span {
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.nosotros-sello small {
+    color: #c7b18c;
+    font-size: 8px;
+    letter-spacing: 1px;
+}
+
+.nosotros-contenido h2 {
+    margin: 15px 0 25px;
+}
+
+.nosotros-contenido p {
+    margin-bottom: 17px;
+    color: #70685d;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.boton-secundario {
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: 15px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #aa9068;
+    color: #7f6848;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* SERVICIOS */
+
+.servicios-titulo {
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.servicios-titulo p {
+    margin: auto;
+}
+
+.servicios-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.servicio-card {
+    padding: 35px 28px;
+    background: white;
+    border: 1px solid #eee8df;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.servicio-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(37, 34, 31, 0.07);
+}
+
+.servicio-icono {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 25px;
+    background: #f0e9de;
+    color: #a58b65;
+    border-radius: 50%;
+}
+
+.servicio-card h3 {
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+.servicio-card p {
+    margin: 0;
+    color: #82796d;
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+/* LLAMADO A LA ACCIÓN */
+
+.seccion-contacto {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 65px max(calc((100% - 1140px) / 2), 45px);
+    background: #25221f;
+}
+
+.seccion-contacto > div > span {
+    color: #c9ae82;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.seccion-contacto h2 {
+    margin: 12px 0 0;
+    color: white;
+    font-size: clamp(30px, 4vw, 43px);
+}
+
+.boton-contacto {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    padding: 17px 25px;
+    background: #e9ddca;
+    color: #25221f;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.boton-contacto:hover {
+    background: #b49a70;
+    color: white;
+}
+
+/* FOOTER */
+
+.footer-premium {
+    padding: 65px 7% 25px;
+    background: #1d1b18;
+    color: #e9ddca;
+}
+
+.footer-contenido {
+    max-width: 1190px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+    padding-bottom: 45px;
+}
+
+.footer-marca .marca-inmobiliaria {
+    color: white;
+}
+
+.footer-marca p {
+    max-width: 300px;
+    margin-top: 20px;
+    color: #b9afa0;
+    font-size: 12px;
+}
+
+.footer-enlaces {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 13px;
+}
+
+.footer-enlaces strong {
+    margin-bottom: 7px;
+    color: #d6bd94;
+    font-size: 12px;
+}
+
+.footer-enlaces a {
+    color: #c4bbaf;
+    font-size: 12px;
+}
+
+.footer-enlaces a:hover {
+    color: white;
+}
+
+.footer-inferior {
+    max-width: 1190px;
+    margin: auto;
+    padding-top: 22px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    border-top: 1px solid #39352f;
+    color: #938b80;
+    font-size: 10px;
+}
+
+/* RESPONSIVE TABLETS */
+
+@media (max-width: 900px) {
+    .inicio-header-contenido {
+        padding: 0 25px;
+    }
+
+    .inicio-nav {
+        gap: 17px;
+    }
+
+    .hero-contenido {
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+
+    .buscador-inicio {
+        margin: 0;
+        padding: 35px 25px;
+    }
+
+    .buscador-opciones {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .buscador-item:nth-child(2) {
+        border-right: none;
+    }
+
+    .seccion-nosotros {
+        gap: 40px;
+        padding: 70px 35px;
+    }
+
+    .nosotros-imagen {
+        min-height: 400px;
+    }
+}
+
+/* RESPONSIVE CELULARES */
+
+@media (max-width: 600px) {
+    .inicio-header-contenido {
+        min-height: 75px;
+        padding: 12px 18px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .marca-inmobiliaria strong {
+        font-size: 16px;
+    }
+
+    .marca-icono {
+        width: 38px;
+        height: 38px;
+    }
+
+    .inicio-nav {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+        padding-top: 12px;
+        border-top: 1px solid #eae3d8;
+    }
+
+    .inicio-nav a {
+        font-size: 11px;
+    }
+
+    .boton-acceso {
+        padding: 10px 13px;
+        font-size: 11px;
+    }
+
+    .hero-inmobiliario {
+        min-height: 570px;
+    }
+
+    .hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(27, 25, 22, 0.85),
+            rgba(27, 25, 22, 0.48)
+        );
+    }
+
+    .hero-contenido {
+        padding: 85px 24px 105px;
+    }
+
+    .hero-contenido h1 {
+        font-size: clamp(40px, 11vw, 54px);
+    }
+
+    .hero-contenido > p {
+        font-size: 13px;
+    }
+
+    .hero-indicador {
+        right: 22px;
+        bottom: 22px;
+        font-size: 8px;
+    }
+
+    .buscador-inicio {
+        padding: 35px 22px;
+    }
+
+    .buscador-titulo h2 {
+        font-size: 24px;
+    }
+
+    .buscador-opciones {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .buscador-item {
+        padding: 0 0 15px;
+        border-right: none;
+        border-bottom: 1px solid #e9e3da;
+    }
+
+    .boton-buscar {
+        width: 100%;
+    }
+
+    .seccion-destacadas,
+    .seccion-servicios {
+        padding: 70px 20px;
+    }
+
+    .seccion-encabezado {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .categorias-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .categoria-card {
+        min-height: 350px;
+    }
+
+    .seccion-nosotros {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 65px 22px;
+    }
+
+    .nosotros-imagen {
+        min-height: 350px;
+    }
+
+    .nosotros-foto {
+        inset: 0 35px 25px 0;
+    }
+
+    .nosotros-sello {
+        width: 140px;
+        height: 140px;
+    }
+
+    .servicios-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .seccion-contacto {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 55px 23px;
+    }
+
+    .footer-contenido {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px 20px;
+    }
+
+    .footer-marca {
+        grid-column: 1 / -1;
+    }
+
+    .footer-inferior {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

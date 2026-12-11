@@ -1,0 +1,268 @@
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #29251f;
+    background: #f8f6f1;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+    --color-fondo: #f8f6f1;
+    --color-blanco: #ffffff;
+    --color-beige: #e9ddca;
+    --color-beige-claro: #f0e9de;
+    --color-negro: #25221f;
+    --color-texto: #514b43;
+    --color-secundario: #8c8377;
+    --color-dorado: #b49a70;
+    --color-borde: #e8e1d7;
+    --color-error: #b94b45;
+    --color-exito: #527b5b;
+
+    --fuente-titulos: 'Playfair Display', Georgia, serif;
+    --sombra-suave: 0 8px 30px rgba(37, 34, 31, 0.06);
+    --sombra-tarjeta: 0 12px 35px rgba(37, 34, 31, 0.09);
+    --radio: 12px;
+    --radio-grande: 20px;
+    --ancho-contenido: 1240px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    background: var(--color-fondo);
+    color: var(--color-texto);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+#root {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0 auto;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--fuente-titulos);
+    color: var(--color-negro);
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: clamp(2.2rem, 5vw, 4rem);
+}
+
+h2 {
+    font-size: clamp(1.7rem, 3vw, 2.6rem);
+}
+
+h3 {
+    font-size: 1.35rem;
+}
+
+p {
+    margin-top: 0;
+}
+
+a {
+    color: var(--color-negro);
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+a:hover {
+    color: var(--color-dorado);
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--color-dorado);
+    outline-offset: 3px;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+header {
+    width: 100%;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+main {
+    width: 100%;
+    min-height: 100vh;
+}
+
+section {
+    margin-bottom: 28px;
+}
+
+article {
+    min-width: 0;
+}
+
+form {
+    width: 100%;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--color-negro);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    min-height: 46px;
+    padding: 11px 14px;
+    color: var(--color-negro);
+    background: var(--color-blanco);
+    border: 1px solid var(--color-borde);
+    border-radius: 8px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--color-dorado);
+    box-shadow: 0 0 0 3px rgba(180, 154, 112, 0.12);
+    outline: none;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input[type="file"] {
+    padding: 9px;
+}
+
+button {
+    min-height: 44px;
+    padding: 11px 22px;
+    border: 1px solid var(--color-negro);
+    border-radius: 7px;
+    background: var(--color-negro);
+    color: var(--color-blanco);
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+button:hover:not(:disabled) {
+    background: var(--color-dorado);
+    border-color: var(--color-dorado);
+    color: var(--color-blanco);
+}
+
+footer {
+    padding: 30px 20px;
+    background: var(--color-negro);
+    color: #e9e1d5;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+small {
+    color: var(--color-secundario);
+    font-size: 0.8rem;
+}
+
+[role="alert"] {
+    color: var(--color-error);
+}
+
+[role="status"] {
+    color: var(--color-exito);
+}
+
+@media (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    h1 {
+        font-size: 2.3rem;
+    }
+
+    section {
+        margin-bottom: 22px;
+    }
+
+    button {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 0.82rem;
+    }
+
+    input,
+    select,
+    textarea {
+        font-size: 16px;
+    }
+}

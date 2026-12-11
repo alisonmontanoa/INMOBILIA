@@ -1,0 +1,159 @@
+.inm-footer {
+    width: 100%;
+    padding: 65px 7% 25px;
+    background: #1d1b18;
+    color: #e9ddca;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* CONTENIDO */
+
+.inm-footer-contenido {
+    width: 100%;
+    max-width: 1190px;
+    margin: 0 auto;
+    padding-bottom: 45px;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 50px;
+}
+
+/* IDENTIDAD */
+
+.inm-footer-logo {
+    display: flex;
+    width: 300px;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+    color: white;
+    text-decoration: none;
+}
+
+.inm-footer-icono {
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+    background: #25221f;
+    border: 1px solid #756449;
+    color: #e9ddca;
+}
+
+.inm-footer-identidad strong {
+    display: block;
+    font-size: 19px;
+    letter-spacing: 2px;
+    line-height: 1.3;
+}
+
+.inm-footer-identidad small {
+    display: block;
+    margin-top: 2px;
+    color: #a18a67;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.inm-footer-marca p {
+    max-width: 300px;
+    margin: 20px 0 0;
+    color: #b9afa0;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* ENLACES */
+
+.inm-footer-enlaces {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 13px;
+}
+
+.inm-footer-enlaces strong {
+    margin-bottom: 7px;
+    color: #d6bd94;
+    font-size: 12px;
+}
+
+.inm-footer-enlaces a {
+    color: #c4bbaf;
+    font-size: 12px;
+    text-decoration: none;
+    transition: color .25s ease;
+}
+
+.inm-footer-enlaces a:hover {
+    color: white;
+}
+
+/* COPYRIGHT */
+
+.inm-footer-inferior {
+    width: 100%;
+    max-width: 1190px;
+    margin: 0 auto;
+    padding-top: 22px;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+    border-top: 1px solid #39352f;
+
+    color: #938b80;
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+/* TABLETS */
+
+@media (max-width: 760px) {
+    .inm-footer {
+        padding: 50px 6% 25px;
+    }
+
+    .inm-footer-contenido {
+        grid-template-columns: 1.5fr 1fr;
+        gap: 35px;
+    }
+
+    .inm-footer-marca {
+        grid-column: 1 / -1;
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 480px) {
+    .inm-footer {
+        padding: 45px 23px 22px;
+    }
+
+    .inm-footer-contenido {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 20px;
+        padding-bottom: 30px;
+    }
+
+    .inm-footer-marca {
+        grid-column: 1 / -1;
+    }
+
+    .inm-footer-identidad strong {
+        font-size: 17px;
+    }
+
+    .inm-footer-inferior {
+        flex-direction: column;
+        gap: 9px;
+        text-align: center;
+    }
+}
